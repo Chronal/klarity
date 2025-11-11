@@ -14,7 +14,7 @@ Kirigami.ApplicationWindow {
     height: 480
 
     // Window title
-    title: "Hello World"
+    title: "Klarity"
 
     // Set the first page that will be loaded when the app opens
     // This can also be set to an id of a Kirigami.Page
