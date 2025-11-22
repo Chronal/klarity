@@ -1,11 +1,8 @@
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls as Controls
+
 import org.kde.kirigami as Kirigami
-
-
-
-// Provides basic features needed for all kirigami applications
 Kirigami.ApplicationWindow {
     // Unique identifier to reference this object
     id: root
@@ -14,7 +11,7 @@ Kirigami.ApplicationWindow {
     height: 480
 
     // Window title
-    title: "Klarity"
+    title: i18nc("@title:window", "Klarity")
 
     // Set the first page that will be loaded when the app opens
     // This can also be set to an id of a Kirigami.Page
