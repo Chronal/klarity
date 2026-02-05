@@ -1,4 +1,5 @@
 use cxx_kde_frameworks::ki18n::{KLocalizedContext, KLocalizedString};
+use cxx_qt::casting::Upcast;
 use cxx_qt_lib::{QByteArray, QGuiApplication, QQmlApplicationEngine, QQuickStyle, QString, QUrl};
 use std::env;
 
@@ -31,7 +32,7 @@ fn main() {
     let mut engine = QQmlApplicationEngine::new();
 
     if let Some(mut engine) = engine.as_mut() {
-        KLocalizedContext::initialize_engine(engine.as_mut().as_qqmlengine());
+        KLocalizedContext::initialize_engine(engine.as_mut().upcast_pin());
         engine.load(&QUrl::from(QML_PATH));
     }
 
